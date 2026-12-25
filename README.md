@@ -1,6 +1,6 @@
 # shader relink
 # DISCLAIMER: this is a vibecoded slop tarkov mod
-it un-pinks your guns. how it does that is between it and god, so don't expect much from me if you report a bug.
+it un-pinks your guns. how it does that is claudes plan, so don't expect much from me.
 
 # why?
 i put a gun mod on SPT 5.0 and half the attachments were bright fucking pink.
