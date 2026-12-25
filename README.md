@@ -37,7 +37,7 @@ probably a magnified one from an old mod. that's missing scope shtuff, i cant fi
 claude's free go pollute an endangered duck habitat to fix it or something
 
 #### what about lasers?
-laser and light beams were getting the wrong kind of shader. 1.0.5 should fix it, but i haven't confirmed that yet.
+laser and light beams were getting the wrong kind of shader. 1.0.5 fixes it.
 
 #### can i turn parts of it off?
 F12. **Enabled** needs a restart, and there are separate ones for **Straighten modded guns** and **Stock muzzle flash**.
