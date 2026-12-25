@@ -39,14 +39,14 @@ claude's free go pollute an endangered duck habitat to fix it or something
 #### what about lasers?
 laser and light beams were getting the wrong kind of shader. 1.0.5 should fix it, but i haven't confirmed that yet.
 
-### can i turn parts of it off?
+#### can i turn parts of it off?
 F12. **Enabled** needs a restart, and there are separate ones for **Straighten modded guns** and **Stock muzzle flash**.
 
-### how do i know it's doing anything?
+#### how do i know it's doing anything?
 every material it fixes gets listed in `BepInEx/LogOutput.log`, if you're into that sort of thing.
 
-### how do i build it?
+#### how do i build it?
 .NET 10 SDK, an SPT install that's been launched at least once, and `dotnet build -c Release -p:SPTPath=<your SPT folder>`
 
-### can i steal this?
-yes. it's [GPL-3.0](LICENSE), copyright (C) 2026 adoreramenn. if you share your version, you have to share the code and keep it GPL.
+#### can i steal this?
+yes. it's [GPL-3.0](LICENSE), copyright (C) 2026 adoreramenn. if you share your version, you have to share the code and keep it GPL. glory be to FOSS!
