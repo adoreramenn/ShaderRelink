@@ -2,7 +2,7 @@
 # DISCLAIMER: this is a vibecoded slop tarkov mod
 it un-pinks your guns. how it does that is between it and god, so don't expect much from me if you report a bug.
 
-# Why the fuck did you make this?
+# why?
 i put a gun mod on SPT 5.0 and half the attachments were bright fucking pink.
 then i fixed that, and my kochevniks were sideways.
 
