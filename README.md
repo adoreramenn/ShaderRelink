@@ -1,5 +1,5 @@
 # shader relink
-# DISCLAIMER: this is a vibecoded slop tarkov mod
+# DISCLAIMER: this is a vibecoded slop toushonka mod
 it un-pinks your guns. how it does that is claudes plan, so don't expect much from me.
 
 **to install:** newest zip from releases, extract into your SPT 5.0 folder, done.
