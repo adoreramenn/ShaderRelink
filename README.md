@@ -47,3 +47,6 @@ every material it fixes gets listed in `BepInEx/LogOutput.log`, if you're into t
 
 ### how do i build it?
 .NET 10 SDK, an SPT install that's been launched at least once, and `dotnet build -c Release -p:SPTPath=<your SPT folder>`
+
+### can i steal this?
+yes. it's [GPL-3.0](LICENSE), copyright (C) 2026 adoreramenn. if you share your version, you have to share the code and keep it GPL.
